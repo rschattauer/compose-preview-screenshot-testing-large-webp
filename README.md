@@ -1,0 +1,1 @@
+# compose-preview-screenshot-testing-large-webp
