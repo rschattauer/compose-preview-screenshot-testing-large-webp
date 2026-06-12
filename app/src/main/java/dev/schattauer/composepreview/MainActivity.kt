@@ -41,7 +41,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
             text = "Hello $name!",
             modifier = modifier
         )
-        val painter = painterResource(id = R.drawable.elevation)
+        val painter = painterResource(id = R.drawable.ic_android_black_24dp)
         Image(
             painter = painter,
             contentDescription = null,

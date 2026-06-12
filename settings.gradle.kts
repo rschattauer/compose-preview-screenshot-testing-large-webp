@@ -24,4 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "ComposePreviewScreenshotTestingLargeWebp"
 include(":app")
- 
+include(":lib")
